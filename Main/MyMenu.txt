@@ -1,0 +1,41 @@
+How to use TDPR Games
+
+1. Click on the game you would like to play (Tic-Tac-Toe, Snake Game, Roulette, Flappy Bird)
+
+
+Tic-Tac-Toe Game:
+
+1. The objective of Tic-Tac-Toe is to get three X’s or O’s in a row
+2. To place an X or O, click on the box that you would like to place it 
+3. The number of wins X and O have are displayed on the right side of the screen
+4. If you would like to reset the board you can click the “Reset” button on the bottom left of the screen
+5. To exit the program click on the “Exit” button on the bottom left of the screen
+
+
+Snake Game:
+
+1. Press play at the top of the screen to play the game
+2. Control the snake by using arrow keys
+3. The objective of the game is to eat the most amount of apples 
+4. You lose the game when you collide with the borders and overlap with yourself 
+5. After the game is finished, press spacebar to play again  
+6. If you need assistance press help and type “hi”
+7. To exit the game press quit 
+
+
+Roulette:
+
+1. Enter your type of bet, number or colour
+2. Enter your guess, either a number 1-30 or a colour red or black
+3. Enter how much you would like to bet
+4. Click roll to roll your bet
+5. Click reset to reset the board 
+6. Click exit to quit to main menu 
+
+
+Flappy Bird:
+
+1. Press “s” to start the game
+2. Press spacebar to fly up 
+3. The objective of the game is to fly through as many pipes as you can to get the highest score
+4. Press “r” to restart the game

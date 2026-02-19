@@ -24,9 +24,9 @@ TDPR Games provides users with:
 🐍 Snake
 
 - Real-time movement and collision detection.
-- TIncreasing difficulty as the snake grows.
-- TArrow-key controls with instant feedback.
-- TScore tracking and responsive design.
+- Increasing difficulty as the snake grows.
+- Arrow-key controls with instant feedback.
+- Score tracking and responsive design.
 
 🕊️ Flappy Bird
 
